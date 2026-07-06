@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:point;LOCK_TIMEOUT=10000
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+  jpa:
+    hibernate:
+      ddl-auto: create
+    open-in-view: false
+
+point:
+  policy:
+    min-accrue-per-tx: 1
+    max-accrue-per-tx: 100000
+    max-holding-per-user: 2000000
+    default-expiry-days: 365
+    min-expiry-days: 1
+    max-expiry-days: 1824
